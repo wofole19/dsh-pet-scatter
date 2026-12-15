@@ -150,7 +150,7 @@ node tests\test-helper.mjs
 
 ### 许可
 
-[MIT](LICENSE) © 2026 解通
+[MIT](LICENSE) © 2026 Wisnwo
 
 ### 致谢
 
@@ -290,7 +290,7 @@ Effect screenshots live in `docs/images/`. `tests/` also contains the icon probi
 
 ### License
 
-[MIT](LICENSE) © 2026 解通
+[MIT](LICENSE) © 2026 Wisnwo
 
 ### Credits
 
