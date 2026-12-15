@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Fish collision scatter",
-    "description": "Lets the dsh-pet desktop fish knock real Windows desktop icons aside when it touches them, with an on/off switch and one-click Restore icons below the composer. Drag a desktop icon onto the fish to feed it: it says it ate the icon, grows its belly, then farts and flies around after about 1.8 seconds; the eaten icon is flung around too. Only icons you drag onto the fish are eaten, never icons it bumps into by itself. The icons stay real desktop items, so double-clicking still launches the app. Turning the plugin off stops it and restores the icons. Windows only; requires dsh-pet desktop mode with the bundled position/feeding bridge patch."
+    "description": "Companion plugin for dsh-pet — requires dsh-pet in desktop mode. Lets the desktop fish knock real Windows desktop icons aside when it touches them, with an on/off switch and one-click Restore icons below the composer. Drag a desktop icon onto the fish to feed it: it says it ate the icon, grows its belly, then farts and flies around after about 1.8 seconds; the eaten icon is flung around too. Only icons you drag onto the fish are eaten, never icons it bumps into by itself. The icons stay real desktop items, so double-clicking still launches the app. Turning the plugin off stops it and restores the icons. Windows only; requires the desktop-pet helper bridge patch for dsh-pet."
   }
 }

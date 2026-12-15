@@ -1,7 +1,8 @@
 {
   "name": "dsh-pet-scatter",
   "version": "0.1.0",
-  "description": "Let the dsh-pet desktop fish knock real Windows desktop icons aside and feed it icons: it grows a belly, farts and flies around.",
+  "description": "Companion plugin for dsh-pet (requires dsh-pet in desktop mode): the fish knocks real Windows desktop icons aside and eats icons you drag onto it, grows a belly, farts and flies around.",
+  "author": "解通",
   "license": "MIT",
   "type": "module",
   "keywords": [
