@@ -21,7 +21,7 @@
 ### 功能
 
 - 🐟 **碰撞散开**：大肥鱼碰到桌面图标时，会把真实的桌面图标撞飞、互相碰撞并慢慢停下。
-- 😋 **喂食**：在桌面上把一个图标拖到大肥鱼身上松手，大肥鱼会播放吃东西动画并显示「吃掉 <图标名>！」，肚子变大；约 1.8 秒后显示「噗——放气啦！」并乱飞出去，被吃掉的图标也会被甩出去到处乱弹、撞散其他图标。
+- 😋 **喂食**：在桌面上把一个图标拖到大肥鱼身上松手，大肥鱼会播放吃东西动画并显示「吃掉 &lt;图标名&gt;！」，肚子变大；约 1.8 秒后显示「噗——放气啦！」并乱飞出去，被吃掉的图标也会被甩出去到处乱弹、撞散其他图标。
 - 🧲 **只吃你喂的**：只有**你手动拖动并松手在大肥鱼身上**的图标会被吃掉；大肥鱼自己溜达或飞过去撞到的图标只会被撞散，不会被吃。
 - ↩️ **一键复原**：输入框下方的控制栏里有「一键复原」按钮，把图标放回原位并清空大肥鱼的肚子，功能保持开启。
 - 🖱️ **仍是真实图标**：移动的是 Explorer 桌面列表里的真实图标项，散开或吐出来之后依然能双击打开对应软件。
@@ -81,7 +81,7 @@
 
 - 最小化 DSH 或显示桌面，才能看到和拖动桌面图标。
 - **碰撞散开**：拖动大肥鱼经过桌面图标（或等它自己溜达过去），被碰到的图标会像台球一样散开、互相碰撞并慢慢停下。
-- **喂食**：拖动一个桌面图标，在大肥鱼身上松手。大肥鱼会显示「吃掉 <图标名>！」，播放吃东西动画并变大；约 1.8 秒后显示「噗——放气啦！」，肚子缩回去并乱飞，被吃掉的图标也会被甩出来在桌面上乱飞、撞散其他图标。连续喂多个图标会叠加肚子大小（最多 4 档）。
+- **喂食**：拖动一个桌面图标，在大肥鱼身上松手。大肥鱼会显示「吃掉 &lt;图标名&gt;！」，播放吃东西动画并变大；约 1.8 秒后显示「噗——放气啦！」，肚子缩回去并乱飞，被吃掉的图标也会被甩出来在桌面上乱飞、撞散其他图标。连续喂多个图标会叠加肚子大小（最多 4 档）。
 - **只有手动拖到它身上的才算**：图标只是在鱼身上经过、或大肥鱼自己撞到的，都只会触发碰撞散开，不会被吃掉。
 - **一键复原**：把图标放回插件记录的位置并清空肚子，功能保持开启；控制栏开关切到「已关闭」或禁用插件也会停止功能并复原图标。
 - 被吃掉的图标在消化期间藏在大肥鱼身下，放气后落地仍是真实的桌面图标，可以双击打开；「一键复原」也会把它放回原位。
@@ -161,7 +161,7 @@ node tests\test-helper.mjs
 ### Features
 
 - 🐟 **Collision scatter**: when the dsh-pet fish touches Windows desktop icons, it knocks the real desktop items aside; they collide with each other and slow to a stop.
-- 😋 **Feeding**: drag a desktop icon onto the fish and release it. The fish plays an eating animation and says "吃掉 <icon name>!" (Ate <icon name>!), then grows its belly. About 1.8 seconds later it says "噗——放气啦！" (Farting!) and flies around; the eaten icon is flung out too and keeps bouncing into other icons.
+- 😋 **Feeding**: drag a desktop icon onto the fish and release it. The fish plays an eating animation and says "吃掉 &lt;icon name&gt;!" (Ate &lt;icon name&gt;!), then grows its belly. About 1.8 seconds later it says "噗——放气啦！" (Farting!) and flies around; the eaten icon is flung out too and keeps bouncing into other icons.
 - 🧲 **Only what you feed**: only icons that **you manually drag and release onto the fish** are eaten. Icons the fish bumps into by itself, or while flying, are only scattered — never eaten.
 - ↩️ **One-click restore**: the control bar below the composer has a Restore button that returns all icons and resets the fish's belly while leaving the plugin enabled.
 - 🖱️ **Real icons**: the plugin moves real items in Explorer's desktop list, so scattered or ejected icons can still be double-clicked to launch their apps.
