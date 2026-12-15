@@ -1,0 +1,60 @@
+{
+  "name": "dsh-pet-scatter",
+  "version": "0.1.0",
+  "description": "Let the dsh-pet desktop fish knock real Windows desktop icons aside and feed it icons: it grows a belly, farts and flies around.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop-pet",
+    "dsh-pet",
+    "desktop-icons",
+    "windows",
+    "cordis"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "native/PetScatter.exe",
+    "native/PetScatter.cs",
+    "patch/apply-dsh-pet-bridge.mjs",
+    "docs",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wofole19/dsh-pet-scatter.git"
+  },
+  "homepage": "https://github.com/wofole19/dsh-pet-scatter#readme",
+  "bugs": {
+    "url": "https://github.com/wofole19/dsh-pet-scatter/issues"
+  }
+}
